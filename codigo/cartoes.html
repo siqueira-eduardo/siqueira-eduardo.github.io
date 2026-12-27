@@ -1,0 +1,15 @@
+<!DOCTYPE html><meta charset="utf-8">
+<style>@font-face{font-family:Gasoek;src:url(../fonte/gasoek.woff2)}@font-face{font-family:Hepta;src:url(../fonte/hepta.woff2);font-weight:1 900}
+*{box-sizing:border-box}body{margin:0;background:transparent;color:#17142b;font:600 25px/1.36 Hepta}
+.c{width:900px;height:868px;position:relative;padding:34px 26px 0}
+.c svg.f{position:absolute;left:0;top:0;width:900px;height:44px}
+.k{height:812px;background:var(--c);border:7px solid #17142b;transform:rotate(var(--g));transform-origin:50% 0;padding:34px 30px 0;position:relative}
+.k::before,.k::after{content:"";position:absolute;top:-36px;left:21%;width:26px;height:62px;background:#c98a4f;border:6px solid #17142b}.k::after{left:auto;right:21%}
+h3{font:400 58px/1 Gasoek;margin:0;text-align:center;letter-spacing:-.01em}img{display:block;width:100%;height:480px;object-fit:cover;object-position:var(--p);border:6px solid #17142b;margin:26px 0 20px}p{margin:0;text-align:center;text-wrap:balance}
+.b{display:inline-flex;align-items:center;height:92px;padding:0 42px;font:750 36px Hepta;color:#fffbf2;background:#17142b;border:5px solid #17142b;box-shadow:inset 0 0 0 4px #fffbf2}.b.v{background:#e5341f}</style>
+<div id="cs"></div><div id="bs" style="padding:20px;display:flex;gap:30px;flex-wrap:wrap"></div>
+<script>
+const P=[['naty','Naty Maison','#f59bb4','naty-1','Catálogo de moda em 3D: cada cor é um cômodo da casa. Prévia, em aprovação pela loja.','35% 0'],['eduanny','Dra. Eduanny Caetano','#4cc3bd','eduanny-1','O sol atravessa um cobogó, com a luz calculada na hora. No ar, com domínio próprio.','0 50%'],['wilson','Wilson Pizzas','#ffc21a','wilson-1','O cliente monta a pizza com o dedo e leva o pedido pronto ao WhatsApp. Demonstração.','50% 50%'],['nossa','Nossa Pizza','#ef4f34','nossa-1','Até três sabores na mesma pizza, com letreiro de neon. Demonstração.','30% 50%'],['campeonatos','Campeonatos de Ouricuri','#8fb8fb','campeonatos','Portal oficial: 80 equipes, 138 jogos, súmula digital e ouvidoria com protocolo.','0 0'],['xadrez','Treinador de xadrez','#ff9a3c','xadrez','Aulas, cerca de 6.500 exercícios e o Stockfish rodando no navegador.','50% 40%'],['simulador','Simulador da Reforma','#f59bb4','simulador','CBS e IBS com as alíquotas oficiais de 2026, conferidos contra a calculadora da Receita Federal.','50% 0'],['prancheta','Prancheta tática','#7fcf8c','prancheta','Jogadas animadas e elenco do Atlético Paraíso. Funciona sem internet.','50% 40%']];
+cs.innerHTML=P.map(([i,n,c,m,d,p],k)=>`<div class="c" id="k-${i}" style="--c:${c};--g:${[-1.1,.9,-.7,1.2,.8,-1,.9,-.8][k]}deg;--p:${p}"><svg class="f" viewBox="0 0 900 44"><path d="M0 8Q450 60 900 8" fill="none" stroke="#b9713f" stroke-width="7"/></svg><div class="k"><h3>${n}</h3><img src="../img/${m}.webp"><p>${d}</p></div></div>`).join('');
+bs.innerHTML=[['site','Entrar no site','v'],['whatsapp','WhatsApp',''],['linkedin','LinkedIn',''],['email','E-mail','']].map(([i,t,c])=>`<span class="b ${c}" id="b-${i}">${t}</span>`).join('');
+</script>

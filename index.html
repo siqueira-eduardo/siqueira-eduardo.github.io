@@ -3,84 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eduardo Siqueira, suporte de TI e desenvolvimento web</title>
-<meta name="description" content="Técnico de Help Desk em Ouricuri-PE. Atendimento presencial e remoto, sistemas ERP e desenvolvimento web.">
+<title>Eduardo Siqueira, sites, sistemas e suporte de TI</title>
+<meta name="description" content="Atendo o chamado e construo o sistema que falta. Sites, sistemas web e suporte de TI em Ouricuri, no Sertão de Pernambuco.">
 <link rel="canonical" href="https://siqueira-eduardo.github.io/">
-<meta property="og:title" content="Eduardo Siqueira, suporte de TI e desenvolvimento web">
-<meta property="og:description" content="Técnico de Help Desk em Ouricuri-PE que também constrói sistemas web.">
-<meta property="og:image" content="https://siqueira-eduardo.github.io/img/capa.png">
+<meta name="theme-color" content="#ffc21a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Eduardo Siqueira, sites, sistemas e suporte de TI">
+<meta property="og:description" content="Um telefone toca no Sertão. Atenda e veja o que eu construí.">
+<meta property="og:image" content="https://siqueira-eduardo.github.io/img/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://siqueira-eduardo.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
-<link rel="preload" href="fonte/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fonte/gasoek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonte/hepta.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
+<noscript><style>.cena{display:none}.parada{background:var(--foto) center/cover;min-height:100svh}.folheto{margin-top:0}</style></noscript>
 </head>
 <body>
+<a class="pular" href="#varal">Ir direto para a lista de projetos</a>
+
+<div class="cena" aria-hidden="true"><canvas id="mundo"></canvas></div>
+
 <header class="topo">
-<div class="larg menu"><a class="nome" href="#">Eduardo Siqueira</a><nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a></nav></div>
-<div class="larg abre">
-<h1>Atendo o chamado e construo o sistema que falta.</h1>
-<p>Sou técnico de Help Desk em Ouricuri, no Sertão de Pernambuco. Atendo 10 cidades do Araripe, presencialmente e a distância, e desenvolvo sistemas web.</p>
-<a class="botao" href="#contato">Falar comigo</a><a href="#projetos">Ver projetos</a>
-</div>
-<div class="sol"></div>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<path fill="#5B9FA6" d="M0 170 L170 162 L205 118 L720 112 L770 150 L905 160 L950 128 L1420 122 L1470 168 L1600 174 V420 H0Z"/>
-<path fill="#2F7A72" d="M0 250 L90 244 L150 212 L420 208 L500 256 L760 270 L840 206 L880 190 L1330 184 L1400 236 L1600 246 V420 H0Z"/>
-<path fill="#164F43" d="M0 312 L240 300 L320 270 L610 266 L700 316 L1010 330 L1120 292 L1600 280 V420 H0Z"/>
-<path fill="#0C332C" d="M0 384 C260 352 420 372 700 378 S1240 350 1600 372 V420 H0Z"/>
-<g fill="#0C332C"><path d="M1288 372V262q0-11 10-11t10 11v44q14 2 14-12v-18q0-8 8-8t8 8v24q0 26-30 26v46z"/><path d="M1288 336q-28 0-28-26v-30q0-8 8-8t8 8v24q0 12 12 12z"/><path d="M196 372v-72q0-8 7-8t7 8v26q9 1 9-8v-12q0-6 6-6t6 6v16q0 18-21 18v32z"/></g>
-</svg>
+  <a class="nome" href="#inicio">Eduardo Siqueira</a>
+  <nav class="links" aria-label="Principal"><a href="#varal">Projetos</a><a href="#quem">Experiência</a><a href="#ligar">Contato</a></nav>
+  <nav class="flamulas" aria-label="Paradas da estrada">
+    <a href="#inicio" style="--c:#ffc21a"><span>Começo</span></a>
+    <a href="#naty" style="--c:#f59bb4"><span>Naty Maison</span></a>
+    <a href="#eduanny" style="--c:#4cc3bd"><span>Dra. Eduanny</span></a>
+    <a href="#campeonatos" style="--c:#4a8df5"><span>Campeonatos</span></a>
+    <a href="#xadrez" style="--c:#ff9a3c"><span>Xadrez</span></a>
+    <a href="#reforma" style="--c:#ef4f34"><span>Reforma Tributária</span></a>
+    <a href="#pizzarias" style="--c:#3a46c0"><span>Pizzarias</span></a>
+    <a href="#ligar" style="--c:#fff0c4"><span>Contato</span></a>
+  </nav>
 </header>
+
 <main>
-<section id="projetos"><div class="larg">
-<h2>Projetos</h2>
-<article class="destaque">
-<a href="https://campeonatos-municipais-ouricuri.vercel.app/"><img src="img/campeonatos.webp" width="1584" height="990" alt="Página inicial do portal dos campeonatos, com o último resultado e os números da competição"></a>
-<div><h3>Campeonatos Municipais de Ouricuri</h3>
-<div><p>Portal oficial dos campeonatos do município, com 80 equipes e 138 jogos. Reúne resultados, classificação e artilharia, súmula digital, área restrita para equipes e atletas e ouvidoria com protocolo.</p>
-<p class="tec">Next.js, TypeScript, Supabase e Vercel. Código privado.</p>
-<p class="links"><a href="https://campeonatos-municipais-ouricuri.vercel.app/">Abrir o portal</a></p></div></div>
+<section class="parada inicio" id="inicio" data-p="0" style="--foto:url(img/cena-0.webp)">
+  <div class="abre">
+    <h1>Atendo o chamado e construo o sistema que falta.</h1>
+    <div class="folha">
+      <p>Sou técnico de Help Desk em Ouricuri, no Sertão de Pernambuco. Atendo 10 cidades do Araripe, na estrada e a distância, e faço sites e sistemas web.</p>
+      <p class="acoes"><button class="botao atender" id="atender" type="button"><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M14 1C6.5 1 1 4.4 1 9.300v3.200C1 14 2.200 15 3.700 15h3.600C8.800 15 10 13.800 10 12.300V9.900c2.500-.6 5.500-.6 8 0v2.400c0 1.500 1.200 2.700 2.700 2.700h3.600c1.500 0 2.700-1 2.700-2.500V9.300C27 4.4 21.500 1 14 1z"/></svg>Atender</button><a href="#varal">Lista de projetos</a></p>
+    </div>
+  </div>
+</section>
+
+<article class="parada" id="naty" data-p="1" style="--foto:url(img/cena-1.webp)">
+  <div class="folheto">
+    <h2>Naty Maison</h2>
+    <p class="verso">Cada cor tem sua porta,<br>cada porta, um vestido.<br>Quem entra só pra olhar<br>sai com o look escolhido.</p>
+    <p>Catálogo de moda em 3D para uma loja de Ouricuri. Cada cor é um cômodo da casa, e o closet corre com o dedo.</p>
+    <p class="tec">Three.js, Blender e Cloudflare Pages. Prévia, em aprovação pela loja.</p>
+    <p class="acoes"><a class="botao" href="https://naty-maison-catalogo.pages.dev/">Abrir o catálogo</a><button type="button" data-telas="naty">Ver telas</button><button type="button" data-toca="1">Girar os vestidos</button></p>
+  </div>
 </article>
-<article class="lado">
-<a href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/"><img src="img/xadrez.webp" width="1280" height="800" loading="lazy" alt="Tela de táticas do treinador, com um tabuleiro e o pedido para achar o melhor lance"></a>
-<div><h3>Treinador de xadrez</h3><p>Plano de treino diário para chegar a 1500 de rating. Tem aulas interativas, cerca de 6.500 exercícios, partidas contra o computador e revisão que explica cada erro. O motor Stockfish roda no próprio navegador, e a conta opcional sincroniza o progresso.</p>
-<p class="tec">TypeScript, Stockfish e Supabase.</p>
-<p class="links"><a href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/">Abrir o treinador</a><a href="https://github.com/siqueira-eduardo/Treinador-de-xadrez-">Ver código</a></p></div>
+
+<article class="parada" id="eduanny" data-p="2" style="--foto:url(img/cena-2.webp)">
+  <div class="folheto">
+    <h2>Dra. Eduanny Caetano</h2>
+    <p class="verso">O sol passa no cobogó<br>e se deita na parede.<br>A luz anda com as horas<br>feito balanço de rede.</p>
+    <p>Site de estética em que o sol atravessa um cobogó, com a luz calculada na hora. A visitante arrasta o sol e sai com a mensagem pronta no WhatsApp.</p>
+    <p class="tec">JavaScript e WebGL. No ar, com domínio próprio.</p>
+    <p class="acoes"><a class="botao" href="https://eduannycaetano.com.br/">Abrir o site</a><button type="button" data-telas="eduanny">Ver telas</button><button type="button" data-toca="2">Mexer no sol</button></p>
+  </div>
 </article>
-<div class="par">
-<article><a href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/"><img src="img/prancheta.webp" width="1280" height="800" loading="lazy" alt="Campo de futebol com onze jogadores posicionados, placar e botão para ver a jogada"></a>
-<h3>Prancheta tática</h3><p>Feita para o time Atlético Paraíso. Mostra jogadas animadas, conduz a partida e organiza o elenco. Funciona sem internet e instala no celular.</p><p class="tec">JavaScript e Firebase.</p>
-<p class="links"><a href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/">Abrir a prancheta</a><a href="https://github.com/siqueira-eduardo/prancheta-atletico-paraiso">Ver código</a></p></article>
-<article><a href="https://simulador-reforma-tributaria-mocha.vercel.app"><img src="img/simulador.webp" width="1280" height="800" loading="lazy" alt="Formulário do simulador com produto, preço e categoria"></a>
-<h3>Simulador da Reforma Tributária</h3><p>Calcula CBS e IBS com as alíquotas oficiais de 2026 e simula 2027. Conferido contra a calculadora oficial da Receita Federal.</p>
-<p class="links"><a href="https://simulador-reforma-tributaria-mocha.vercel.app">Abrir o simulador</a><a href="https://github.com/siqueira-eduardo/simulador-reforma-tributaria">Ver código</a></p></article>
-</div>
-<ul class="lista">
-<li><h3><a href="https://github.com/siqueira-eduardo/portfolio-suporte-tecnico">Portfólio de suporte técnico</a></h3><p>Modelos de chamado, roteiros de diagnóstico, cenários resolvidos passo a passo e um laboratório de análise de logs.</p></li>
-<li><h3><a href="https://github.com/siqueira-eduardo/Libras">Libras</a></h3><p>Protótipo que reconhece pela câmera gestos cadastrados pela própria pessoa, sem salvar nem enviar vídeo.</p></li>
-<li><h3><a href="https://github.com/siqueira-eduardo/atletico-champions">Atlético Champions</a></h3><p>Gestão de competições esportivas, com classificação, súmulas, estatísticas e elencos.</p></li>
-<li><h3><a href="https://github.com/siqueira-eduardo/Agenda">Agenda</a></h3><p>Organização pessoal, estudos e metas, com assistente de IA.</p></li>
-<li><h3><a href="https://github.com/siqueira-eduardo/Calculadora-">Calculadora em Java</a></h3><p>Oito operações, no terminal e em janela, com testes automáticos a cada envio.</p></li>
-</ul>
-</div></section>
-<section id="experiencia" class="faixa"><div class="larg"><h2>Experiência e formação</h2>
-<div class="duas"><div>
-<div class="item"><h3>Técnico de Help Desk, Vita Sertão</h3><p>Atendimento ao usuário, diagnóstico e suporte presencial e remoto em 10 cidades do Sertão do Araripe.</p></div>
-<div class="item"><h3>Agente Censitário Supervisor, IBGE</h3><p>Acompanhamento, organização e suporte às equipes de campo.</p></div>
-<div class="item"><h3>O que uso no trabalho</h3><p>Sistemas ERP Gdoor, Velo e Digisat. Hardware, redes e sistemas operacionais. TypeScript, React, Next.js, JavaScript, Java, Supabase e Vercel.</p></div>
-<div class="item"><h3>Para onde vou</h3><p>Segurança da informação, com a meta de atuar em um SOC Nível 1.</p></div>
-</div><div>
-<div class="item"><h3>Cursando</h3><ul class="simples"><li>Bacharelado em Tecnologia da Informação, UFMS</li><li>Sistemas de Informação, UniFatecie</li><li>Gestão Pública, Unioeste</li></ul></div>
-<div class="item"><h3>Formação técnica</h3><ul class="simples"><li>Informática</li><li>Administração</li></ul></div>
-<div class="item"><h3>Certificações</h3><ul class="simples"><li>CCNA Introduction to Networks, Cisco (2022)</li><li>Assistente de Suporte de Informática, 240h, FAT (2024)</li><li>Introdução a Banco de Dados Relacionais, DIO (2024)</li><li>Excel: fórmulas avançadas, PROCV e PROCX, LinkedIn Learning</li></ul></div>
-</div></div></div></section>
+
+<article class="parada" id="campeonatos" data-p="3" style="--foto:url(img/cena-3.webp)">
+  <div class="folheto">
+    <h2>Campeonatos de Ouricuri</h2>
+    <p class="verso">Tem oitenta times em campo<br>e juiz de apito na mão.<br>Acabou o jogo, o placar<br>já muda a classificação.</p>
+    <p>Portal oficial dos campeonatos do município, com 80 equipes e 138 jogos: resultados, artilharia, súmula digital, área das equipes e ouvidoria com protocolo.</p>
+    <p class="tec">Next.js, TypeScript, Supabase e Vercel. Código privado.</p>
+    <p class="acoes"><a class="botao" href="https://campeonatos-municipais-ouricuri.vercel.app/">Abrir o portal</a><button type="button" data-telas="campeonatos">Ver telas</button><button type="button" data-toca="3">Chutar a bola</button></p>
+  </div>
+</article>
+
+<article class="parada" id="xadrez" data-p="4" style="--foto:url(img/cena-4.webp)">
+  <div class="folheto">
+    <h2>Treinador de xadrez</h2>
+    <p class="verso">Cavalo pula em L,<br>bispo corre atravessado.<br>O computador explica<br>cada lance que deu errado.</p>
+    <p>Treino diário para chegar a 1500 de rating, com aulas interativas, cerca de 6.500 exercícios e revisão que explica cada erro.</p>
+    <p class="tec">TypeScript, Supabase e Stockfish rodando no navegador.</p>
+    <p class="acoes"><a class="botao" href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/">Abrir o treinador</a><button type="button" data-telas="xadrez">Ver telas</button><button type="button" data-toca="4">Mover o cavalo</button></p>
+  </div>
+</article>
+
+<article class="parada" id="reforma" data-p="5" style="--foto:url(img/cena-5.webp)">
+  <div class="folheto">
+    <h2>Simulador da Reforma Tributária</h2>
+    <p class="verso">Dois impostos na balança,<br>CBS e IBS.<br>Bota o preço, lê o número:<br>a dúvida desaparece.</p>
+    <p>Calcula os impostos novos com as alíquotas oficiais de 2026 e simula 2027. Conferido contra a calculadora da Receita Federal.</p>
+    <p class="acoes"><a class="botao" href="https://simulador-reforma-tributaria-mocha.vercel.app">Abrir o simulador</a><button type="button" data-telas="reforma">Ver telas</button><button type="button" data-toca="5">Mexer na balança</button></p>
+  </div>
+</article>
+
+<article class="parada" id="pizzarias" data-p="6" style="--foto:url(img/cena-6.webp)">
+  <div class="folheto">
+    <h2>Wilson Pizzas e Nossa Pizza</h2>
+    <p class="verso">De noite a praça acende,<br>a massa espera o freguês,<br>que põe com o próprio dedo<br>dois sabores, quatro, três.</p>
+    <p>Dois sites em que o cliente monta a pizza arrastando os ingredientes, vê o total na hora e leva o pedido pronto para o WhatsApp.</p>
+    <p class="tec">JavaScript puro e Vercel. Demonstrações da Siqueira Enterprise.</p>
+    <p class="acoes"><a class="botao" href="https://wilson-pizzas-ouricuri.vercel.app/">Abrir a Wilson</a><a class="botao" href="https://nossa-pizza-ouricuri.vercel.app/">Abrir a Nossa</a><button type="button" data-telas="pizzarias">Ver telas</button><button type="button" data-toca="6">Montar a pizza</button></p>
+  </div>
+</article>
+
+<section class="varal" id="varal">
+  <div class="larg">
+    <h2>Todos no varal</h2>
+    <p class="intro">Cordel se vende pendurado no barbante. Puxe o que interessar.</p>
+    <ul class="corda" id="corda"></ul>
+  </div>
+</section>
+
+<section class="quem" id="quem">
+  <div class="larg">
+    <h2>Quem atende do outro lado</h2>
+    <div class="cols">
+      <div>
+        <h3>Técnico de Help Desk, Vita Sertão</h3><p>Atendimento ao usuário, diagnóstico e suporte presencial e remoto em 10 cidades do Sertão do Araripe.</p>
+        <h3>Agente Censitário Supervisor, IBGE</h3><p>Acompanhamento, organização e suporte às equipes de campo.</p>
+        <h3>Para onde vou</h3><p>Segurança da informação, com a meta de atuar em um SOC Nível 1.</p>
+      </div>
+      <div>
+        <h3>Ferramentas do ofício</h3>
+        <ul class="ferr"><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Three.js</li><li>WebGL</li><li>Java</li><li>Supabase</li><li>Vercel</li><li>Cloudflare</li><li>Gdoor</li><li>Velo</li><li>Digisat</li><li>Hardware</li><li>Redes</li></ul>
+      </div>
+      <div>
+        <h3>Cursando</h3><ul><li>Bacharelado em Tecnologia da Informação, UFMS</li><li>Sistemas de Informação, UniFatecie</li><li>Gestão Pública, Unioeste</li></ul>
+        <h3>Formação técnica</h3><ul><li>Informática</li><li>Administração</li></ul>
+      </div>
+      <div>
+        <h3>Certificações</h3><ul><li>CCNA Introduction to Networks, Cisco (2022)</li><li>Assistente de Suporte de Informática, 240h, FAT (2024)</li><li>Introdução a Banco de Dados Relacionais, DIO (2024)</li><li>Excel: fórmulas avançadas, PROCV e PROCX, LinkedIn Learning</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="parada fim" id="ligar" data-p="7" style="--foto:url(img/cena-7.webp)">
+  <div class="abre">
+    <h2>Agora é a sua vez de ligar.</h2>
+    <div class="folha">
+      <p>Precisa de um site, de um sistema sob medida, de presença no Google ou de alguém que resolva o computador? Me conte o problema do seu jeito.</p>
+      <p class="acoes"><a class="botao atender" href="https://wa.me/5587991807592?text=Oi%2C%20Eduardo!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20conversar.">Chamar no WhatsApp</a><a href="mailto:eduardosiqueir20@gmail.com">eduardosiqueir20@gmail.com</a></p>
+      <p class="redes"><a href="https://github.com/siqueira-eduardo">GitHub</a><a href="https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a">LinkedIn</a><a href="https://instagram.com/siqueira.enterprise">Instagram</a></p>
+    </div>
+  </div>
+  <p class="marca">Siqueira Enterprise</p>
+</section>
 </main>
-<footer id="contato" class="contato"><section><div class="larg"><h2>Tem um projeto ou um problema de TI para resolver?</h2>
-<p>Aceito projetos freelance: sistemas web, sites e suporte de TI.</p>
-<p><a class="botao" href="https://wa.me/5587991807592" target="_blank" rel="noopener">Falar no WhatsApp</a></p>
-<p class="mail"><a href="mailto:eduardosiqueir20@gmail.com">eduardosiqueir20@gmail.com</a></p>
-<p class="links"><a href="https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a">LinkedIn</a><a href="https://github.com/siqueira-eduardo">GitHub</a><a href="https://instagram.com/_eduardo.siqueira_">Instagram</a></p>
-</div></section></footer>
+
+<dialog id="telas" aria-labelledby="tl-t"><div class="tl-topo"><h2 id="tl-t"></h2><button type="button" id="tl-x">Fechar</button></div><div class="tl-fila" id="tl-fila" tabindex="0"></div></dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="faca" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<script src="app.js" defer></script>
 </body>
 </html>
