@@ -1,0 +1,24 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><link rel="stylesheet" href="site/estilo.css"><style>
+body{width:1200px;overflow:hidden;background:#fff}
+#b{position:relative;width:1200px;height:520px;overflow:hidden;isolation:isolate}
+#b .cor{position:absolute;inset:0;z-index:-1}
+#b .nome{position:absolute;left:44px;top:34px;width:760px;line-height:.86}#b .curso{position:absolute;left:46px;bottom:88px;font-size:36px;margin:0}#b .fr{position:absolute;left:47px;bottom:42px;font-size:24px;font-weight:500}
+#b .vt{position:absolute;left:860px;top:34px;perspective:1500px;--fh:600px}
+#b .tela img{width:100%;height:100%;object-fit:cover}
+#c{width:800px;height:520px;position:relative;overflow:hidden;display:none}#c img{position:absolute;left:44px;top:128px;width:800px;border-radius:12px;box-shadow:0 18px 50px -10px rgba(0,0,0,.45)}
+#c h2{position:absolute;left:42px;top:36px;font-size:62px;white-space:nowrap}
+</style><body><div id="b"><div class="cor" id="c0"></div><div class="cor" id="c1"></div><h1 class="nome"><span class="linha">Eduardo</span><span class="linha">Siqueira</span></h1><p class="curso">Tecnologia da Informação</p><p class="fr">Sites e sistemas para o seu negócio</p><div class="vt"><div class="fone" id="fone"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div class="tela"><img id="im"></div></div></div></div><div id="c"><h2></h2><img></div>
+<script>
+const $=s=>document.querySelector(s),P=[50,75,100,125,150],LN=[...document.querySelectorAll('.linha')].map(el=>{const q=[...el.textContent].map(c=>{const s=document.createElement('span');s.textContent=c;return s});el.replaceChildren(...q);return{q,av:q.map(()=>[])}});
+const T=[{q:'wilson',a:40,b:164,c:'#ffd21c',i:'#143d20',f:[[140,90,80,90,70,90,130],[130,60,120,90,80,50,70,110]]},{q:'naty',a:12,b:62,c:'#f0b0b7',i:'#3b0a14',f:[[70,80,140,120,70,80,90],[80,60,80,140,110,60,80,90]]},{q:'eduanny',a:14,b:70,c:'#74c0aa',i:'#43091a',f:[[90,130,80,70,70,120,140],[140,60,90,70,120,60,70,80]]},{q:'camp',a:8,b:66,c:'#0b1f6b',i:'#ffffff',f:[[100,70,70,150,120,70,80],[90,60,150,90,70,60,120,110]]}];
+const larg=(av,w)=>{const k=Math.min(3,Math.max(0,Math.floor((w-50)/25)));return av[k]+(av[k+1]-av[k])*(w-P[k])/25};let corpo;
+async function prepara(){await document.fonts.load('880 100px Anybody','E');await document.fonts.load('600 20px Hanken','E');const n=$('.nome');n.style.fontSize='100px';P.forEach(p=>LN.forEach(l=>{l.q.forEach(s=>s.style.fontStretch=p+'%');l.q.forEach((s,i)=>l.av[i].push(s.getBoundingClientRect().width/100))}));corpo=Math.min(...LN.map(l=>760/l.av.reduce((a,v)=>a+larg(v,84),0)));n.style.fontSize=corpo+'px'}
+const li=(t)=>t<0?0:t>1?1:t,sv=t=>{t=li(t);return t*t*(3-2*t)},mola=t=>t<=0?0:1-Math.exp(-6*t)*Math.cos(9*t);
+const CICLO=2.6,N=T.length;
+function nome(k,t){const A=T[(k+N-1)%N],B=T[k],m=mola(t/.9);LN.forEach((l,n)=>{const w=B.f[n].map((x,i)=>A.f[n][i]+(x-A.f[n][i])*m);let a=-150,b=150;for(let j=0;j<24;j++){const d=(a+b)/2;w.reduce((s,x,i)=>s+larg(l.av[i],Math.min(150,Math.max(50,x+d))),0)>760/corpo?b=d:a=d}w.forEach((x,i)=>l.q[i].style.fontStretch=Math.min(150,Math.max(50,x+a)).toFixed(1)+'%')})}
+async function quadro(s){const k=Math.floor(s/CICLO)%N,t=s%CICLO,A=T[(k+N-1)%N],B=T[k];
+ $('#c0').style.background=A.c;$('#c1').style.background=B.c;$('#c1').style.clipPath=`circle(${sv(t/.6)*1300}px at 1030px 300px)`;$('#b').style.color=t<.22?A.i:B.i;nome(k,t-.05);
+ let ry=-14;const virou=t>=.24;if(t<.24)ry=-14+104*sv(t/.24);else if(t<.75)ry=-90+76*(1-Math.pow(1-(t-.24)/.51,3));$('#fone').style.setProperty('--ry',ry+'deg');$('#fone').style.setProperty('--rx','3deg');
+ const C=virou?B:A,u=virou?(t-.24)/(CICLO-.24):1,f=Math.round(C.a+(C.b-C.a)*u);const im=$('#im');im.src=`q/${C.q}/${String(f).padStart(4,'0')}.jpg`;await im.decode()}
+async function cartao(o){$('#b').style.display='none';const c=$('#c');c.style.display='block';c.style.background=o.c;c.style.color=o.i;const h=$('#c h2');h.textContent=o.n;h.style.fontStretch=(o.w||80)+'%';const im=$('#c img');im.src='site/img/'+o.f+'.webp';await im.decode()}
+</script></body></html>

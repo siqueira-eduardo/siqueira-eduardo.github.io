@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eduardo Siqueira, sites, sistemas e suporte de TI</title>
-<meta name="description" content="Atendo o chamado e construo o sistema que falta. Sites, sistemas web e suporte de TI em Ouricuri, no Sertão de Pernambuco.">
+<title>Eduardo Siqueira, Tecnologia da Informação</title>
+<meta name="description" content="Sites e sistemas que o cliente usa pelo celular: pedido de pizza, catálogo de loja, agenda de clínica e portal de campeonato. Veja funcionando e peça o seu.">
 <link rel="canonical" href="https://siqueira-eduardo.github.io/">
-<meta name="theme-color" content="#ffc21a">
+<meta name="theme-color" content="#ffd21c">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Eduardo Siqueira, sites, sistemas e suporte de TI">
-<meta property="og:description" content="Um telefone toca no Sertão. Atenda e veja o que eu construí.">
+<meta property="og:title" content="Eduardo Siqueira, Tecnologia da Informação">
+<meta property="og:description" content="Sites e sistemas para o seu negócio. Veja funcionando e peça o seu.">
 <meta property="og:image" content="https://siqueira-eduardo.github.io/img/capa.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,149 +18,138 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icone-180.png">
-<link rel="preload" href="fonte/gasoek.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonte/hepta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonte/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonte/hanken.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
-<noscript><style>.cena{display:none}.parada{background:var(--foto) center/cover;min-height:100svh}.folheto{margin-top:0}</style></noscript>
 </head>
-<body>
-<a class="pular" href="#varal">Ir direto para a lista de projetos</a>
+<body data-n="pizzaria">
+<a class="pular" href="#trabalhos">Ir para os trabalhos</a>
 
-<div class="cena" aria-hidden="true"><canvas id="mundo"></canvas></div>
+<header class="palco" id="inicio">
+  <div class="onda" aria-hidden="true"></div>
+  <nav class="topo" aria-label="Principal"><a href="#trabalhos">Trabalhos</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
 
-<header class="topo">
-  <a class="nome" href="#inicio">Eduardo Siqueira</a>
-  <nav class="links" aria-label="Principal"><a href="#varal">Projetos</a><a href="#quem">Experiência</a><a href="#ligar">Contato</a></nav>
-  <nav class="flamulas" aria-label="Paradas da estrada">
-    <a href="#inicio" style="--c:#ffc21a"><span>Começo</span></a>
-    <a href="#naty" style="--c:#f59bb4"><span>Naty Maison</span></a>
-    <a href="#eduanny" style="--c:#4cc3bd"><span>Dra. Eduanny</span></a>
-    <a href="#campeonatos" style="--c:#4a8df5"><span>Campeonatos</span></a>
-    <a href="#xadrez" style="--c:#ff9a3c"><span>Xadrez</span></a>
-    <a href="#reforma" style="--c:#ef4f34"><span>Reforma Tributária</span></a>
-    <a href="#pizzarias" style="--c:#3a46c0"><span>Pizzarias</span></a>
-    <a href="#ligar" style="--c:#fff0c4"><span>Contato</span></a>
-  </nav>
+  <div class="quem">
+    <h1 class="nome" aria-label="Eduardo Siqueira"><span class="linha" aria-hidden="true">Eduardo</span><span class="linha" aria-hidden="true">Siqueira</span></h1>
+    <p class="curso">Tecnologia da Informação</p>
+  </div>
+
+  <div class="venda">
+    <p class="frase">Faço sites e sistemas que o seu cliente usa pelo celular.</p>
+    <div class="ramos" role="group" aria-label="Escolha um negócio para ver um site que eu fiz">
+      <button type="button" data-n="pizzaria" aria-pressed="true">Pizzaria</button>
+      <button type="button" data-n="loja" aria-pressed="false">Loja</button>
+      <button type="button" data-n="clinica" aria-pressed="false">Clínica</button>
+      <button type="button" data-n="campeonato" aria-pressed="false">Campeonato</button>
+    </div>
+    <p class="legenda" id="legenda" aria-live="polite">Wilson Pizzas: o cliente monta a pizza e vê o total na hora.</p>
+    <p class="acoes"><a class="botao" id="quero" href="https://wa.me/5587991807592?text=Oi%2C%20Eduardo!%20Vi%20o%20seu%20portf%C3%B3lio.%20Tenho%20uma%20pizzaria%20e%20quero%20um%20site%20assim.">Quero um site assim</a><a class="fio" id="abrir" href="https://wilson-pizzas-ouricuri.vercel.app/">Abrir este site</a><button class="fio" id="testar" type="button">Testar no celular ao lado</button></p>
+  </div>
+
+  <div class="vitrine">
+    <div class="fone" id="fone">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <div class="tela" id="tela"><video id="filme" muted loop playsinline autoplay preload="auto" poster="v/pizzaria.webp" aria-label="Gravação do site da Wilson Pizzas: a massa recebe queijo, calabresa, pimentão, cebola e manjericão"><source src="v/pizzaria.mp4" type="video/mp4"></video></div>
+    </div>
+    <button class="pausa" id="pausa" type="button" aria-label="Pausar a gravação"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M7 5h4v14H7zM13 5h4v14h-4z"/><path class="t" d="M8 5l11 7-11 7z"/></svg></button>
+  </div>
 </header>
 
 <main>
-<section class="parada inicio" id="inicio" data-p="0" style="--foto:url(img/cena-0.webp)">
-  <div class="abre">
-    <h1>Atendo o chamado e construo o sistema que falta.</h1>
-    <div class="folha">
-      <p>Sou técnico de Help Desk em Ouricuri, no Sertão de Pernambuco. Atendo 10 cidades do Araripe, na estrada e a distância, e faço sites e sistemas web.</p>
-      <p class="acoes"><button class="botao atender" id="atender" type="button"><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M14 1C6.5 1 1 4.4 1 9.300v3.200C1 14 2.200 15 3.700 15h3.600C8.800 15 10 13.800 10 12.300V9.900c2.500-.6 5.500-.6 8 0v2.400c0 1.500 1.200 2.700 2.700 2.700h3.600c1.500 0 2.700-1 2.700-2.500V9.300C27 4.4 21.500 1 14 1z"/></svg>Atender</button><a href="#varal">Lista de projetos</a></p>
+<section class="pilha" id="trabalhos" aria-label="Trabalhos">
+
+  <article class="obra o-clinica">
+    <div class="diz">
+      <h2>Dra. Eduanny Caetano</h2>
+      <p class="fato">No ar, com domínio próprio.</p>
+      <p>Site de uma clínica de estética. A visitante arrasta o sol pelas horas do dia, entende o que ele faz com o melasma e sai com a mensagem da consulta pronta no WhatsApp.</p>
+      <p class="acoes"><a class="botao" href="https://eduannycaetano.com.br/">Abrir o site</a><a class="fio" data-zap="Vi o site da Dra. Eduanny no seu portfólio e quero um para a minha clínica." href="https://wa.me/5587991807592">Quero um parecido</a></p>
     </div>
-  </div>
+    <a class="mostra" href="https://eduannycaetano.com.br/" tabindex="-1" aria-hidden="true"><img src="img/eduanny.webp" width="1600" height="1000" loading="lazy" alt=""></a>
+  </article>
+
+  <article class="obra o-pizza vira">
+    <div class="diz">
+      <h2>Wilson Pizzas</h2>
+      <p class="fato">Demonstração. Os pedidos não são enviados.</p>
+      <p>O cliente arrasta os ingredientes até a massa e vê o total na hora. O pedido chega escrito, com tamanho, borda, endereço e pagamento.</p>
+      <p class="acoes"><a class="botao" href="https://wilson-pizzas-ouricuri.vercel.app/">Montar uma pizza</a><a class="fio" data-zap="Montei uma pizza na demonstração da Wilson Pizzas e quero um site para o meu negócio." href="https://wa.me/5587991807592">Quero um parecido</a></p>
+    </div>
+    <a class="mostra" href="https://wilson-pizzas-ouricuri.vercel.app/" tabindex="-1" aria-hidden="true"><img src="img/wilson.webp" width="1600" height="1000" loading="lazy" alt=""></a>
+  </article>
+
+  <article class="obra o-nossa">
+    <div class="diz">
+      <h2>Nossa Pizza</h2>
+      <p class="fato">Demonstração. Os pedidos não são enviados.</p>
+      <p>Um, dois ou três sabores na mesma pizza. O neon separa as partes enquanto o cliente escolhe e apaga quando a pizza fica pronta.</p>
+      <p class="acoes"><a class="botao" href="https://nossa-pizza-ouricuri.vercel.app/">Escolher os sabores</a><a class="fio" data-zap="Testei a demonstração da Nossa Pizza e quero um site para o meu negócio." href="https://wa.me/5587991807592">Quero um parecido</a></p>
+    </div>
+    <div class="mostra com-filme"><video data-src="v/nossa.mp4" poster="v/nossa.webp" muted loop playsinline preload="none" aria-label="Gravação do site da Nossa Pizza: a pizza é dividida em dois sabores e um neon separa as metades"></video><img src="img/nossa.webp" width="1600" height="1000" loading="lazy" alt=""></div>
+  </article>
+
+  <article class="obra o-loja vira">
+    <div class="diz">
+      <h2>Naty Maison</h2>
+      <p class="fato">Prévia, em aprovação pela loja.</p>
+      <p>Catálogo de roupas em 3D. Cada cor é um cômodo da casa: a cliente entra, vê o vestido no corpo, separa na sacola e pergunta o preço.</p>
+      <p class="acoes"><a class="botao" href="https://naty-maison-catalogo.pages.dev/">Entrar no catálogo</a><a class="fio" data-zap="Vi o catálogo da Naty Maison no seu portfólio e quero um para a minha loja." href="https://wa.me/5587991807592">Quero um parecido</a></p>
+    </div>
+    <a class="mostra" href="https://naty-maison-catalogo.pages.dev/" tabindex="-1" aria-hidden="true"><img src="img/naty.webp" width="1600" height="1000" loading="lazy" alt=""></a>
+  </article>
+
+  <article class="obra o-campeonato">
+    <div class="diz">
+      <h2>Campeonatos de Ouricuri</h2>
+      <p class="fato">No ar, com 80 equipes e 138 jogos.</p>
+      <p>Portal com resultados, classificação, artilharia, súmula digital, área das equipes e ouvidoria com protocolo. Acaba o jogo, a tabela muda.</p>
+      <p class="acoes"><a class="botao" href="https://campeonatos-municipais-ouricuri.vercel.app/">Abrir o portal</a><a class="fio" data-zap="Vi o portal dos campeonatos no seu portfólio e quero conversar sobre um sistema." href="https://wa.me/5587991807592">Quero um sistema</a></p>
+    </div>
+    <a class="mostra" href="https://campeonatos-municipais-ouricuri.vercel.app/" tabindex="-1" aria-hidden="true"><img src="img/campeonatos.webp" width="1584" height="990" loading="lazy" alt=""></a>
+  </article>
 </section>
 
-<article class="parada" id="naty" data-p="1" style="--foto:url(img/cena-1.webp)">
-  <div class="folheto">
-    <h2>Naty Maison</h2>
-    <p class="verso">Cada cor tem sua porta,<br>cada porta, um vestido.<br>Quem entra só pra olhar<br>sai com o look escolhido.</p>
-    <p>Catálogo de moda em 3D para uma loja de Ouricuri. Cada cor é um cômodo da casa, e o closet corre com o dedo.</p>
-    <p class="tec">Three.js, Blender e Cloudflare Pages. Prévia, em aprovação pela loja.</p>
-    <p class="acoes"><a class="botao" href="https://naty-maison-catalogo.pages.dev/">Abrir o catálogo</a><button type="button" data-telas="naty">Ver telas</button><button type="button" data-toca="1">Girar os vestidos</button></p>
-  </div>
-</article>
-
-<article class="parada" id="eduanny" data-p="2" style="--foto:url(img/cena-2.webp)">
-  <div class="folheto">
-    <h2>Dra. Eduanny Caetano</h2>
-    <p class="verso">O sol passa no cobogó<br>e se deita na parede.<br>A luz anda com as horas<br>feito balanço de rede.</p>
-    <p>Site de estética em que o sol atravessa um cobogó, com a luz calculada na hora. A visitante arrasta o sol e sai com a mensagem pronta no WhatsApp.</p>
-    <p class="tec">JavaScript e WebGL. No ar, com domínio próprio.</p>
-    <p class="acoes"><a class="botao" href="https://eduannycaetano.com.br/">Abrir o site</a><button type="button" data-telas="eduanny">Ver telas</button><button type="button" data-toca="2">Mexer no sol</button></p>
-  </div>
-</article>
-
-<article class="parada" id="campeonatos" data-p="3" style="--foto:url(img/cena-3.webp)">
-  <div class="folheto">
-    <h2>Campeonatos de Ouricuri</h2>
-    <p class="verso">Tem oitenta times em campo<br>e juiz de apito na mão.<br>Acabou o jogo, o placar<br>já muda a classificação.</p>
-    <p>Portal oficial dos campeonatos do município, com 80 equipes e 138 jogos: resultados, artilharia, súmula digital, área das equipes e ouvidoria com protocolo.</p>
-    <p class="tec">Next.js, TypeScript, Supabase e Vercel. Código privado.</p>
-    <p class="acoes"><a class="botao" href="https://campeonatos-municipais-ouricuri.vercel.app/">Abrir o portal</a><button type="button" data-telas="campeonatos">Ver telas</button><button type="button" data-toca="3">Chutar a bola</button></p>
-  </div>
-</article>
-
-<article class="parada" id="xadrez" data-p="4" style="--foto:url(img/cena-4.webp)">
-  <div class="folheto">
-    <h2>Treinador de xadrez</h2>
-    <p class="verso">Cavalo pula em L,<br>bispo corre atravessado.<br>O computador explica<br>cada lance que deu errado.</p>
-    <p>Treino diário para chegar a 1500 de rating, com aulas interativas, cerca de 6.500 exercícios e revisão que explica cada erro.</p>
-    <p class="tec">TypeScript, Supabase e Stockfish rodando no navegador.</p>
-    <p class="acoes"><a class="botao" href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/">Abrir o treinador</a><button type="button" data-telas="xadrez">Ver telas</button><button type="button" data-toca="4">Mover o cavalo</button></p>
-  </div>
-</article>
-
-<article class="parada" id="reforma" data-p="5" style="--foto:url(img/cena-5.webp)">
-  <div class="folheto">
-    <h2>Simulador da Reforma Tributária</h2>
-    <p class="verso">Dois impostos na balança,<br>CBS e IBS.<br>Bota o preço, lê o número:<br>a dúvida desaparece.</p>
-    <p>Calcula os impostos novos com as alíquotas oficiais de 2026 e simula 2027. Conferido contra a calculadora da Receita Federal.</p>
-    <p class="acoes"><a class="botao" href="https://simulador-reforma-tributaria-mocha.vercel.app">Abrir o simulador</a><button type="button" data-telas="reforma">Ver telas</button><button type="button" data-toca="5">Mexer na balança</button></p>
-  </div>
-</article>
-
-<article class="parada" id="pizzarias" data-p="6" style="--foto:url(img/cena-6.webp)">
-  <div class="folheto">
-    <h2>Wilson Pizzas e Nossa Pizza</h2>
-    <p class="verso">De noite a praça acende,<br>a massa espera o freguês,<br>que põe com o próprio dedo<br>dois sabores, quatro, três.</p>
-    <p>Dois sites em que o cliente monta a pizza arrastando os ingredientes, vê o total na hora e leva o pedido pronto para o WhatsApp.</p>
-    <p class="tec">JavaScript puro e Vercel. Demonstrações da Siqueira Enterprise.</p>
-    <p class="acoes"><a class="botao" href="https://wilson-pizzas-ouricuri.vercel.app/">Abrir a Wilson</a><a class="botao" href="https://nossa-pizza-ouricuri.vercel.app/">Abrir a Nossa</a><button type="button" data-telas="pizzarias">Ver telas</button><button type="button" data-toca="6">Montar a pizza</button></p>
-  </div>
-</article>
-
-<section class="varal" id="varal">
-  <div class="larg">
-    <h2>Todos no varal</h2>
-    <p class="intro">Cordel se vende pendurado no barbante. Puxe o que interessar.</p>
-    <ul class="corda" id="corda"></ul>
-  </div>
+<section class="servicos" id="servicos">
+  <h2>O que eu faço</h2>
+  <ul>
+    <li><a data-zap="Quero conversar sobre um site." href="https://wa.me/5587991807592"><b>Sites</b><span>Cardápio, catálogo ou agenda que abre rápido no celular e leva a mensagem pronta para o seu WhatsApp.</span></a></li>
+    <li><a data-zap="Quero conversar sobre um sistema." href="https://wa.me/5587991807592"><b>Sistemas</b><span>Cadastro, tabela, relatório, área com senha. Feito para a rotina que você já tem.</span></a></li>
+    <li><a data-zap="Quero colocar o meu negócio no Google." href="https://wa.me/5587991807592"><b>Google</b><span>O perfil da sua empresa no mapa, com endereço, horário, fotos e botão para ligar.</span></a></li>
+    <li><a data-zap="Preciso de suporte de TI." href="https://wa.me/5587991807592"><b>Suporte</b><span>Computador, rede e sistema com problema. É o que eu resolvo todo dia, no local e a distância.</span></a></li>
+  </ul>
 </section>
 
-<section class="quem" id="quem">
-  <div class="larg">
-    <h2>Quem atende do outro lado</h2>
-    <div class="cols">
-      <div>
-        <h3>Técnico de Help Desk, Vita Sertão</h3><p>Atendimento ao usuário, diagnóstico e suporte presencial e remoto em 10 cidades do Sertão do Araripe.</p>
-        <h3>Agente Censitário Supervisor, IBGE</h3><p>Acompanhamento, organização e suporte às equipes de campo.</p>
-        <h3>Para onde vou</h3><p>Segurança da informação, com a meta de atuar em um SOC Nível 1.</p>
-      </div>
-      <div>
-        <h3>Ferramentas do ofício</h3>
-        <ul class="ferr"><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Three.js</li><li>WebGL</li><li>Java</li><li>Supabase</li><li>Vercel</li><li>Cloudflare</li><li>Gdoor</li><li>Velo</li><li>Digisat</li><li>Hardware</li><li>Redes</li></ul>
-      </div>
-      <div>
-        <h3>Cursando</h3><ul><li>Bacharelado em Tecnologia da Informação, UFMS</li><li>Sistemas de Informação, UniFatecie</li><li>Gestão Pública, Unioeste</li></ul>
-        <h3>Formação técnica</h3><ul><li>Informática</li><li>Administração</li></ul>
-      </div>
-      <div>
-        <h3>Certificações</h3><ul><li>CCNA Introduction to Networks, Cisco (2022)</li><li>Assistente de Suporte de Informática, 240h, FAT (2024)</li><li>Introdução a Banco de Dados Relacionais, DIO (2024)</li><li>Excel: fórmulas avançadas, PROCV e PROCX, LinkedIn Learning</li></ul>
-      </div>
-    </div>
+<section class="mais" aria-labelledby="t-mais">
+  <h2 id="t-mais">Também está no ar</h2>
+  <div class="tres">
+    <a class="t1" href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/"><img src="img/xadrez.webp" width="1280" height="800" loading="lazy" alt="Tela de táticas com o tabuleiro e o próximo lance a encontrar"><b>Treinador de xadrez</b><span>Aulas, cerca de 6.500 exercícios e revisão que explica cada erro.</span></a>
+    <a class="t2" href="https://simulador-reforma-tributaria-mocha.vercel.app"><img src="img/simulador.webp" width="1280" height="800" loading="lazy" alt="Formulário do simulador com produto, preço e categoria"><b>Simulador da Reforma Tributária</b><span>CBS e IBS com as alíquotas de 2026, conferidos com a calculadora da Receita Federal.</span></a>
+    <a class="t3" href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/"><img src="img/prancheta.webp" width="1280" height="800" loading="lazy" alt="Campo com onze jogadores posicionados e botão para ver a jogada"><b>Prancheta tática</b><span>Jogadas animadas e elenco do time. Funciona sem internet.</span></a>
   </div>
+  <p class="codigos">Código aberto no GitHub: <a href="https://github.com/siqueira-eduardo/portfolio-suporte-tecnico">Suporte técnico</a>, <a href="https://github.com/siqueira-eduardo/Libras">Libras</a>, <a href="https://github.com/siqueira-eduardo/atletico-champions">Atlético Champions</a>, <a href="https://github.com/siqueira-eduardo/Agenda">Agenda</a> e <a href="https://github.com/siqueira-eduardo/Calculadora-">Calculadora em Java</a>.</p>
 </section>
 
-<section class="parada fim" id="ligar" data-p="7" style="--foto:url(img/cena-7.webp)">
-  <div class="abre">
-    <h2>Agora é a sua vez de ligar.</h2>
-    <div class="folha">
-      <p>Precisa de um site, de um sistema sob medida, de presença no Google ou de alguém que resolva o computador? Me conte o problema do seu jeito.</p>
-      <p class="acoes"><a class="botao atender" href="https://wa.me/5587991807592?text=Oi%2C%20Eduardo!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20conversar.">Chamar no WhatsApp</a><a href="mailto:eduardosiqueir20@gmail.com">eduardosiqueir20@gmail.com</a></p>
-      <p class="redes"><a href="https://github.com/siqueira-eduardo">GitHub</a><a href="https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a">LinkedIn</a><a href="https://instagram.com/siqueira.enterprise">Instagram</a></p>
-    </div>
-  </div>
-  <p class="marca">Siqueira Enterprise</p>
+<section class="sobre" id="sobre">
+  <h2>Sobre mim</h2>
+  <p class="resumo">De dia, resolvo problema de computador, rede e sistema para as equipes da Vita Sertão. Por conta própria, faço os sites e sistemas que você viu aqui.</p>
+  <dl>
+    <div><dt>Trabalho</dt><dd><b>Help Desk, Vita Sertão</b>Atendimento, diagnóstico e suporte em 10 cidades.</dd><dd><b>Agente Censitário Supervisor, IBGE</b>Organização e suporte das equipes de campo no Censo 2022.</dd></div>
+    <div><dt>Estudo</dt><dd><b>Tecnologia da Informação, UFMS</b>Bacharelado, em andamento.</dd><dd><b>Sistemas de Informação, UniFatecie</b>Em andamento.</dd><dd><b>Gestão Pública, Unioeste</b>Em andamento.</dd><dd><b>Técnico em Informática e em Administração</b>Concluídos.</dd></div>
+    <div><dt>Certificados</dt><dd><b>CCNA Introduction to Networks</b>Cisco, 2022.</dd><dd><b>Assistente de Suporte de Informática</b>FAT, 240 horas, 2024.</dd><dd><b>Banco de Dados Relacionais</b>DIO, 2024.</dd><dd><b>Excel avançado</b>LinkedIn Learning.</dd></div>
+    <div><dt>Ferramentas</dt><dd>TypeScript, JavaScript, React, Next.js, Three.js, Java, Supabase, Vercel e Cloudflare. Gdoor, Velo e Digisat. Hardware e redes.</dd></div>
+  </dl>
+</section>
+
+<section class="contato" id="contato">
+  <h2 class="fora">Contato</h2>
+  <form class="recado" id="recado">
+    <p>Oi, Eduardo! Tenho <span class="sel"><select id="r-tenho" aria-label="O que você tem"><option>uma pizzaria</option><option>uma loja</option><option>uma clínica</option><option>um campeonato</option><option>um restaurante</option><option>um escritório</option><option>outro negócio</option></select></span> e quero <span class="sel"><select id="r-quero" aria-label="O que você quer"><option>um site</option><option>um sistema</option><option>aparecer no Google</option><option>suporte de TI</option><option>tirar uma dúvida</option></select></span>.</p>
+    <button class="botao" type="submit">Mandar no WhatsApp</button>
+  </form>
+  <footer><p><a href="mailto:eduardosiqueir20@gmail.com">eduardosiqueir20@gmail.com</a><a href="https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a">LinkedIn</a><a href="https://github.com/siqueira-eduardo">GitHub</a><a href="https://instagram.com/siqueira.enterprise">Instagram</a></p><p class="marca">Ouricuri, PE. Siqueira Enterprise</p></footer>
 </section>
 </main>
-
-<dialog id="telas" aria-labelledby="tl-t"><div class="tl-topo"><h2 id="tl-t"></h2><button type="button" id="tl-x">Fechar</button></div><div class="tl-fila" id="tl-fila" tabindex="0"></div></dialog>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="faca" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<a class="zap" id="zap" href="https://wa.me/5587991807592?text=Oi%2C%20Eduardo!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20conversar." aria-label="Falar no WhatsApp"><span>Falar no&nbsp;</span>WhatsApp</a>
 <script src="app.js" defer></script>
 </body>
 </html>

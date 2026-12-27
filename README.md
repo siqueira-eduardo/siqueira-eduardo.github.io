@@ -1,34 +1,21 @@
-# siqueira-eduardo.github.io
+# Portfólio de Eduardo Siqueira
 
-Portfólio de Eduardo Siqueira: uma xilogravura de cordel em 3D. Um telefone toca no Sertão, o chamado corre pelo fio dos postes e, conforme a página rola, o dia passa e cada projeto aparece como um lugar da estrada.
+https://siqueira-eduardo.github.io/
 
-No ar: https://siqueira-eduardo.github.io/
+Página única em HTML, CSS e JavaScript, sem biblioteca e sem etapa de montagem. O que está aqui é o que vai para o ar.
 
-## O que é cada coisa
+| Arquivo | O que tem |
+| --- | --- |
+| `index.html` | Textos, links e trabalhos |
+| `estilo.css` | Cores de cada negócio (`data-n`), blocos empilhados e telefone |
+| `app.js` | Nome com letras elásticas, troca de negócio, telefone e recado do WhatsApp |
+| `v/` | Gravações dos sites em uso, com a primeira imagem de cada uma |
+| `img/` | Telas dos trabalhos, ícone e imagem de compartilhamento |
+| `fonte/` | Anybody e Hanken Grotesk, licença SIL OFL |
+| `ferramentas/` | Roteiros que gravaram os sites e geraram as imagens do perfil |
 
-- `index.html`: textos e links. `estilo.css`: visual da página.
-- `app.js`: gerado, não editar. O código está em `codigo/src/`:
-  - `lugares.js`: os objetos 3D (casa, cobogó, campo, tabuleiro, feira, pizzarias, telefone, moto), todos feitos em código.
-  - `tinta.js`: a impressão em gravura (talho, contorno, papel e tinta fora de registro).
-  - `mundo.js`: câmera, hora do dia e cores de cada parada.
-  - `app.js`: rolagem, botões e a lista de projetos do varal.
-- `img/`: telas dos projetos e cenas de reserva. `fonte/`: Gasoek One e Hepta Slab, com as licenças.
+## Trocar ou incluir um negócio na abertura
 
-## Mudar e gerar de novo
-
-Texto e link de cada parada: direto no `index.html`. Projetos do varal: a lista `PROJ`, em `codigo/src/app.js`. Depois de mexer em `codigo/`:
-
-```
-cd codigo
-npm install
-npm run site
-```
-
-Para ver no computador, rode `python3 -m http.server` nesta pasta.
-
-## Cuidados
-
-- Sem 3D no aparelho, cada parada mostra a cena já impressa (`img/cena-*.webp`).
-- Quem pede menos movimento vê tudo parado. Em aparelho lento, a resolução cai sozinha.
-
-Siqueira Enterprise.
+1. Ponha `v/nome.mp4` e `v/nome.webp` (tela de celular, 390 x 800).
+2. Acrescente o negócio em `RAMOS` e em `FORMAS`, no `app.js`.
+3. Crie as cores em `body[data-n=nome]`, no `estilo.css`, e o botão em `.ramos`, no `index.html`.
