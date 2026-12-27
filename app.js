@@ -65,7 +65,8 @@ function marcaPausa() { pausa.classList.toggle('parado', parado); pausa.setAttri
 pausa.addEventListener('click', () => { parado = !parado; marcaPausa(); if (parado) filme.pause(); else toca(); });
 if (calma) { filme.removeAttribute('autoplay'); filme.pause(); } marcaPausa();
 function fechaTeste() { if (moldura) { moldura.remove(); moldura = null; testar.textContent = 'Testar no celular ao lado'; filme.hidden = false; pausa.hidden = false; toca(); } }
-const mede2 = () => { if (moldura) moldura.style.transform = `scale(${tela.clientWidth / 390},${tela.clientHeight / 800})`; };
+/* a barra de rolagem do computador fica para fora da tela do celular */
+const mede2 = () => { if (!moldura) return; moldura.style.width = 390 + innerWidth - document.documentElement.clientWidth + 'px'; moldura.style.transform = `scale(${tela.clientWidth / 390},${tela.clientHeight / 800})`; };
 testar.addEventListener('click', () => {
   if (moldura) return fechaTeste();
   moldura = document.createElement('iframe'); moldura.title = 'Site funcionando: ' + RAMOS[atual].diz; moldura.src = RAMOS[atual].url; tela.append(moldura); mede2();
